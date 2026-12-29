@@ -8,6 +8,12 @@ Canonical folder: `skills/codex-migration-recovery`. Use the collection for inst
 
 The complete audit helper, skill instructions, references, templates, tests, license, and attribution were already carried into the collection. No personal recovery packages or credentials are included. Consolidation does not start a migration, modify live Codex state, or resume restored work.
 
+## Maintenance status
+
+This standalone repository is retained for provenance and historical audit-helper evidence. The maintained skill and installation instructions are in the [skills collection](https://github.com/reycarrorg/skills/tree/main/skills/codex-migration-recovery). The standalone [CI dependency update in PR #1](https://github.com/reycarrorg/codex-migration-recovery/pull/1) is separate from the maintained distribution and does not indicate a new migration or run against live Codex state.
+
+When verifying a recovery, record the exact helper revision, manifest coverage, skipped or inaccessible paths, and hash results. An audit result is not automatic permission to restore or resume work.
+
 ## Install with Codex's built-in skill installer
 
 ```sh
