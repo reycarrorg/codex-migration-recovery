@@ -1,4 +1,19 @@
-# Codex Migration Recovery
+<div align="center">
+  <h1>Codex Migration Recovery</h1>
+  <p><strong>Check what survived a computer migration before resuming local work.</strong></p>
+  <p>Historical standalone package · Python audit helper</p>
+  <p><a href="#moved-to-the-skills-collection">Current package</a> · <a href="#recovery-sequence">Recovery sequence</a> · <a href="#audit-helper-and-earlier-ci">Audit helper</a> · <a href="#license">License</a></p>
+</div>
+
+## Recovery sequence
+
+For a new installation, go straight to the [maintained package](https://github.com/reycarrorg/skills/tree/main/skills/codex-migration-recovery). This repository preserves the standalone implementation for comparison.
+
+1. **Capture.** Record an immutable baseline of the authorized local project and task state. Keep subsequent changes in separate deltas.
+2. **Compare.** Review the manifest against the destination. Report missing files, unreadable paths and mismatches separately so a partial check stays visible.
+3. **Decide.** Verify a staged copy before switching computers. Keep the source available until the destination is accepted. Restarting automations requires its own decision.
+
+Read the [original scope](SKILL.md) when interpreting an earlier audit. The package covers local Codex state. It cannot export a ChatGPT account or grant access to a connected service.
 
 ## Moved to the skills collection
 
