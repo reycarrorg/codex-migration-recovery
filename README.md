@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/branding/concepts/a.png" width="112" height="112" alt="Codex Migration Recovery · Two machines">
   <h1>Codex Migration Recovery</h1>
   <p><strong>Check what survived a computer migration before resuming local work.</strong></p>
   <p>Historical standalone package · Python audit helper</p>
